@@ -1,0 +1,9 @@
+.list-line-wrapper {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+
+	width: 100%;
+
+	padding: calc(var(--index) * 0.4) calc(var(--index) * 2);
+}
